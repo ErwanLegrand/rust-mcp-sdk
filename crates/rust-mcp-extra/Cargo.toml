@@ -18,7 +18,7 @@ rust-mcp-sdk = {  version = "0.7.3" , path = "../rust-mcp-sdk", default-features
 base64 = {workspace = true, optional=true}
 nanoid = {version="0.4", optional=true}
 once_cell = {version="1.2", optional=true}
-rand = {version="0.9.2", features = ["std", "alloc"] , optional=true}
+rand = {version="0.9.3", features = ["std", "alloc"] , optional=true}
 rand_distr = {version="0.5.1", optional=true}
 
 
